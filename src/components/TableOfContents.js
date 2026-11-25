@@ -12,7 +12,7 @@ const items = [
   ["07", "Services & Pricelist"],
   ["08", "Audience Voice"],
   ["09", "FAQ for Brands"],
-  ["10", "Contact & Media Kit"],
+  ["10", "Contact & Rate Card"],
 ];
 
 export function TableOfContents() {
