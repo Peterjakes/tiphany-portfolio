@@ -27,6 +27,8 @@ import queensCorner from "../images/QueensCorner KE.jpg";
 import waraFragrance from "../images/Wara fragrance.png";
 import aceHousehold from "../images/Ace_household.jpg";
 import doctorZeng from "../images/Dr_zeng.jpg";
+import baristaReel from "../images/barista-reel.jpg";
+import enkataReel from "../images/enkata-reel.jpeg";
 
 export const IMG = {
   beauty1,
@@ -58,4 +60,6 @@ export const IMG = {
   waraFragrance,
   aceHousehold,
   doctorZeng,
+  baristaReel,
+  enkataReel,
 };
