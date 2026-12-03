@@ -1,4 +1,3 @@
-// src/components/Portfolio.jsx
 import { motion } from "framer-motion";
 import { Eye, Heart, MessageCircle } from "lucide-react";
 import { Section, PhotoPlaceholder, fadeUp } from "./primitives";
